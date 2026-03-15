@@ -1,0 +1,113 @@
+Our goal is to make our **content workflow AI-enabled**.
+
+We want to automate research, scripting, and content idea generation using AI.
+
+This assignment tests whether you can **design and build a simple AI system that helps creators generate viral crypto content ideas.**
+
+Examples you may use:
+
+- Python
+- JavaScript
+- Local LLMs (Ollama, etc.)
+- HuggingFace models
+- n8n
+- Web scraping
+- Any open-source AI tools
+
+---
+
+# Assignment Task
+
+Build a **simple AI-powered system that helps generate viral crypto content ideas.**
+
+Your system should do the following:
+
+---
+
+# Step 1 — Collect Viral Content Data
+
+Your system should collect viral crypto content from sources such as:
+
+- YouTube videos
+- Twitter / X posts
+- Reddit discussions
+- Crypto news or blogs
+
+Focus on content with **high engagement** (views, likes, shares, comments).
+
+---
+
+# Step 2 — Identify Patterns
+
+Your system should analyze the collected data and identify patterns such as:
+
+- Viral hooks
+- Popular crypto topics
+- Common storytelling structures
+- Trending narratives
+
+---
+
+# Step 3 — Generate Content Ideas
+
+Using the insights, your system should generate:
+
+- **5 viral Instagram reel ideas**
+- **3 YouTube video ideas**
+- **3 Twitter thread ideas**
+
+Each idea should include:
+
+- Hook
+- Topic
+- Angle or storyline
+
+---
+
+# Bonus (Optional)
+
+If possible, your system can also:
+
+- Generate **short script outlines**
+- Suggest **viral hooks**
+- Identify **trending Web3 topics**
+
+This is optional but highly impressive.
+
+---
+
+# Technical Expectations
+
+You can use any of the following tools:
+
+- Python
+- JavaScript
+- Web scraping
+- n8n
+- Local LLMs
+- HuggingFace models
+- Open-source AI frameworks
+
+The goal is to demonstrate **problem-solving and system design ability**.
+
+---
+
+# Deliverables
+
+Please submit:
+
+1. **Short demo video (3–5 minutes)** explaining your system
+2. **Code repository (GitHub or shared files)**
+3. **Instructions on how to run the system**
+
+---
+
+# Submission
+
+**Submit here - https://forms.gle/KVURvMm4XsDuHPA3A**
+
+Upload your work to **Google Drive or GitHub** and submit the **shareable link**.
+
+Make sure access is set to: 
+
+**Anyone with the link can view.**
